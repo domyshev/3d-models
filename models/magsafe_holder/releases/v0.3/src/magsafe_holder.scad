@@ -1,16 +1,20 @@
 // Self-contained v0.3 snapshot: no dependency on the development details folder.
 use <components/magsafe-ring/ring-indexed-textured.scad>
-use <components/vertical-support/support-adjustable-base.scad>
+use <components/vertical-support/support-rounded-hollow.scad>
 use <components/sculpted-leg/shared/leg_geometry.scad>
 use <components/m12-clamp-fasteners/shared/fastener_geometry.scad>
 
-part = "layout"; // layout, assembly, ring, support, leg_x, leg_y, bolt, nut
+part = "assembly"; // layout, assembly, ring, support, leg_x, leg_y, bolt, nut
 show_labels = true;
 $fn = 96;
 
 module long_leg() { sculpted_leg_extended_root(45.5); }
 module short_leg() { sculpted_leg(33.1, rounded_end = true); }
-module support() { support_adjustable_base(with_leveling_socket = false); }
+module support() {
+    // Match the October 19 limited-texture print: smooth ears, untrimmed sole.
+    let($fn = 0, $fa = 12, $fs = 2)
+        support_rounded_hollow(textured = true, texture_max_z = 62.5-21/2-2);
+}
 module caption(label, p) {
     if (show_labels) color("#555555") translate(p)
         linear_extrude(0.3) text(label,size=4,halign="center");
@@ -26,7 +30,7 @@ module assembled_holder() {
 }
 module laid_out_holder() {
     translate([-80,45,0]) ring_indexed_textured();
-    translate([15,45,-4]) support();
+    translate([15,45,0]) support();
     translate([60,45,1.5]) long_leg();
     translate([-80,-40,1.5]) short_leg();
     translate([0,-40,0]) clamp_bolt_textured();
@@ -41,7 +45,7 @@ module laid_out_holder() {
 if (part=="layout") laid_out_holder();
 else if (part=="assembly") assembled_holder();
 else if (part=="ring") ring_indexed_textured();
-else if (part=="support") translate([0,0,-4]) support();
+else if (part=="support") support();
 else if (part=="leg_x") translate([0,0,1.5]) long_leg();
 else if (part=="leg_y") translate([0,0,1.5]) short_leg();
 else if (part=="bolt") clamp_bolt_textured();

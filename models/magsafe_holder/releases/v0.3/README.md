@@ -1,25 +1,20 @@
 # MagSafe Holder v0.3
 
-## Release v0.3.4
+## Release v0.3.5
 
-[Download 3MF](https://github.com/domyshev/3d-models/releases/download/v0.3.4/magsafe_holder_v0.3_a1_mini.3mf)
-· [Download complete ZIP](https://github.com/domyshev/3d-models/releases/download/v0.3.4/magsafe_holder_v0.3.4.zip)
+[Download 3MF](https://github.com/domyshev/3d-models/releases/download/v0.3.5/magsafe_holder_v0.3_a1_mini.3mf)
+· [Download complete ZIP](https://github.com/domyshev/3d-models/releases/download/v0.3.5/magsafe_holder_v0.3.5.zip)
 · [Assembly instructions](#assembly-instructions)
 
-**Validation:** the design has working printed prototypes; the exact final
-lightweight 3MF has been slice-verified, not yet printed and load-tested as a
-complete set. The checklist below remains open.
+**Validation:** Earlier prototypes and components have been printed.
+The exact v0.3.5 pink PETG project was sliced, but the full set has not been
+printed, assembled and load-tested from this file.
 
-Released on 2026-11-03.
-
-Version 0.3.4 fixes documentation links following review: image-gallery
-directories on the GitHub release use directory URLs, and historical models
-and photographs in HISTORY.md use absolute tag-pinned GitHub URLs that also
-work from the downloaded ZIP.
-Photos, geometry, individual STLs, OpenSCAD sources, and the Bambu project are
-unchanged from v0.3.3. No new physical testing is claimed. The inherited
-65 degrees C bed setting remains unchanged and requires confirmation.
-Earlier releases and tags remain available.
+Version 0.3.5 restores the October 19 limited-texture support, with smooth
+upper ears and a flat, untrimmed sole. The only included Bambu project uses
+pink PETG and places the upright support at 90 degrees on the plate.
+OpenSCAD opens in assembly view by default. Previous assets remain at
+[v0.3.4](https://github.com/domyshev/3d-models/releases/tag/v0.3.4).
 
 Version 0.3 has one design, named simply **MagSafe Holder v0.3**. There is no
 Compact or Full-Height selection for this version. This self-contained snapshot
@@ -115,18 +110,17 @@ binds or use a power driver.
    misaligned teeth into place or bend the fork arms.
 6. Place the holder on a level table. Check all four feet, thread seating,
    charger retention, cable clearance, and angle locking before adding a phone.
-   The central support intentionally clears the table; it is not a leveling
-   foot. If it rocks or a joint moves, resolve that before use.
+   The support reaches the nominal table plane and is not adjustable. If the
+   holder rocks or a joint moves, resolve that before use.
 
 ## Final-profile validation checklist
 
 This checklist is pending, not a record of completed tests. Existing prototype
-tests do not validate the exact final optimized profile.
+tests do not validate the exact pink PETG profile.
 
 - [ ] Print all eight pieces from the published 3MF without changing its
-  reinforcement modifiers. Record printer, filament, and any profile changes.
-- [ ] Confirm bed adhesion with the saved 65 degrees C textured-PEI setting;
-  review the filament warning rather than assuming it is harmless.
+  settings. Record printer, filament, and any profile changes.
+- [ ] Confirm bed adhesion with the saved 65 degrees C textured-PEI setting.
 - [ ] Check clean, continuous fork walls and teeth, and remove supports without
   breaking the ears or studs.
 - [ ] Check every threaded joint and complete the assembly above.
@@ -140,12 +134,9 @@ tests do not validate the exact final optimized profile.
 - [Individual STL files](stl/): six unique components; duplicate both leg files.
 - [Bambu Studio project](bambu/magsafe_holder_v0.3_a1_mini.3mf): all eight pieces
   are independently movable objects, arranged for an A1 mini.
-
-There is only one printable support: `stl/support.stl`. The source file
-`components/vertical-support/support-adjustable-base.scad` builds the final
-support using helpers from `support-rounded-hollow.scad`. These are implementation
-dependencies, not two stand variants. The historical `adjustable` filename does
-not indicate an active leveling socket: the v0.3 entry point disables it.
+The OpenSCAD assembly, individual support STL and pink PETG project all
+use the October 19 limited-texture support. Its sole is 4 mm lower than the
+v0.3.4 support and reaches the nominal table plane. It has no M6 socket.
 
 ### How to see the assembled holder
 
@@ -153,15 +144,10 @@ The view switch is in the **SCAD source**, not in an STL file. An STL contains
 fixed geometry and has no switch between separate parts and an assembled model.
 
 1. Open [src/magsafe_holder.scad](src/magsafe_holder.scad) in OpenSCAD.
-2. Near the beginning of the file, replace `part = "layout";` with:
-
-   ```scad
-   part = "assembly";
-   ```
-
-3. Press **F5** (Preview) to see the complete assembled holder. Depending on
+   The default is `part = "assembly";`.
+2. Press **F5** (Preview) to see the complete assembled holder. Depending on
    your keyboard, use **Fn+F5**, or choose **Design > Preview** from the menu.
-4. To return to the separated, labeled parts, set `part = "layout";` and
+3. To show the separated, labeled parts, set `part = "layout";` and
    preview again. `show_labels` affects only this presentation layout.
 
 There is currently no supplied STL of the whole assembled holder. To create
@@ -187,9 +173,9 @@ colors; identical components share a color.
 | Part | Quantity | Infill | Wall loops |
 | --- | ---: | --- | ---: |
 | Outer-textured indexed ring | 1 | 15% Grid | 2 |
-| Upright hollow support, integral studs | 1 | 25% Grid; 100% Zig Zag at stud roots | 6 |
-| Long rounded leg | 2 | 25% Grid; 100% Zig Zag at socket | 5 |
-| Short rounded leg | 2 | 25% Grid; 100% Zig Zag at socket | 5 |
+| Upright hollow support, integral studs | 1 | 100% Zig Zag | 6 |
+| Long rounded leg | 2 | 40% Grid | 5 |
+| Short rounded leg | 2 | 40% Grid | 5 |
 | Textured M12 clamp bolt | 1 | 100% Zig Zag | 5 |
 | Textured M12 clamp nut | 1 | 100% Zig Zag | 5 |
 
@@ -198,54 +184,19 @@ bolt.stl and nut.stl. They are binary STL files, one component per file.
 
 ![Eight separate objects on the A1 mini plate](bambu/plate.png)
 
-Printer: Bambu Lab A1 mini, 0.4 mm nozzle, 0.20 mm layers, white PolyTerra PLA.
-Strength settings are per-object overrides: the global default is only 15%.
-Supports are tree supports from the build plate only. The support stands upright
-on its flat base. In the currently saved project, all four legs stand on their
-socket ends with the rounded ends upward; the bolt and nut also stand upright.
-Five non-printing volume modifiers preserve solid infill in the loaded regions:
-
-- The support's bottom 22 mm of print height is solid, covering all four integral
-  studs and their roots up to assembly Z=26 mm. The original modeled cavity
-  above this region remains hollow.
-- The first 10.35 mm of each leg, measured axially from its socket opening, is
-  solid. This includes the 8.35 mm socket and its 2 mm backing.
-
-All remaining support and leg regions use 25% infill with the original wall
-counts. Ring and fastener strength settings and support settings are unchanged.
-The final layout places the legs upright. All eight printable meshes were compared against the previous
-project and are identical: no dimensions, textures or indexing teeth changed.
-The modifiers affect slicing only; the SCAD and STL geometry is unchanged.
-The deliberately modeled internal cavity remains hollow even with 100% infill.
-Do not interpret the global infill percentage as the percentage of every object.
+Printer: Bambu Lab A1 mini, 0.4 mm nozzle, 0.20 mm layers, pink Generic PETG.
+The saved temperatures are 240 °C at the nozzle and 65 °C on Textured PEI
+for all layers. The support stands on its flat base at 90 degrees on the plate;
+all four legs stand on their socket ends, domes up. The eight pieces use
+per-object infill settings as shown above, with no reinforcement modifiers.
+The modeled cavity in the support remains hollow even at 100% infill.
 
 ### Verified slice
 
-The final upright-leg layout was sliced on 2026-10-30 with Bambu Studio 2.7.1.62.
-The project contains one 180 x 180 mm plate with all eight objects and five local
-strength modifiers. All six STL exports completed successfully, and the complete
-plate sliced with no object skipped or outside the build area.
-Estimated consumption is **109.60 g (34.78 m)**, including supports; estimated
-total time is **4 h 55 min 40 s**. These are slicer estimates, not measured print
-results. The supplied project contains the verified sliced output, and the plate
-PNG shows the same upright-leg arrangement.
-
-For comparison, the earlier horizontal-leg layout with optimized infill estimated
-110.65 g and 5 h 25 min 46 s. Before infill optimization, the horizontal layout
-estimated 121.88 g and 5 h 43 min 6 s. The final profile and orientation together
-save approximately 10.1% of filament relative to that original estimate without
-changing the exterior. The lighter settings still require physical load testing;
-preserved loaded zones are not a guarantee of identical mechanical performance.
-
-The [profile utility](tools/optimize_infill.py) documents the exact modifier
-construction. Run it on the original unmodified v0.3 project, then re-slice the
-output in Bambu Studio. Do not apply it twice to an already optimized project.
-
-The inherited white-PLA preset sets the textured PEI bed to 65 degrees C.
-Bambu Studio reports a bed-temperature warning for this filament. This setting
-was retained from the existing print profile, not silently changed; review it
-before printing. CLI preset-location and organic-support notices also occur.
-Successful slicing does not substitute for inspecting the preview or test prints.
+Bambu Studio 2.7.1.62 sliced all eight objects on one plate.
+Estimated consumption: **117.37 g**, including supports.
+Estimated time: **6 h 28 min 10 s**. Inspect both upper ears in Preview
+before printing. These are slicer estimates, not physical test results.
 
 ## Fit and testing notes
 
@@ -257,13 +208,12 @@ were tested during development.
 Not every component has been reprinted after the latest minor surface changes,
 including the added texture on the bolt head and nut. These final decorative
 revisions should not be interpreted as independently print-validated.
-Separately, the lighter infill settings with localized reinforcement have been
-verified by slicing, but have not yet been physically load-tested. Earlier
-component tests do not establish the strength of the optimized print profile.
+Earlier component tests do not establish the strength of the exact v0.3.5
+PETG profile.
 
 The nominal footprint is 114 x 96.2 mm. Foot axes are at 14 mm above the table;
-the support's flat bottom is at 4 mm, so it intentionally clears the tabletop.
-M12 studs project 8 mm; leg sockets are 8.35 mm deep. Avoid overtightening PLA
+the support's flat bottom is at the nominal table plane.
+M12 studs project 8 mm; leg sockets are 8.35 mm deep. Avoid overtightening printed
 threads. Full infill does not eliminate layer-direction weakness at stud roots.
 
 Support dimples stop 2 mm below the lower edge of the upper indexing disk.

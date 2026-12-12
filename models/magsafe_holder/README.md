@@ -2,25 +2,23 @@
 
 ## Start here
 
-1. [Download the A1 mini Bambu Studio project](https://github.com/domyshev/3d-models/releases/download/v0.3.4/magsafe_holder_v0.3_a1_mini.3mf).
-2. [Download the complete v0.3.4 ZIP](https://github.com/domyshev/3d-models/releases/download/v0.3.4/magsafe_holder_v0.3.4.zip) for source, STLs, images, and license files.
+1. [Download the A1 mini Bambu Studio project](https://github.com/domyshev/3d-models/releases/download/v0.3.5/magsafe_holder_v0.3_a1_mini.3mf).
+2. [Download the complete v0.3.5 ZIP](https://github.com/domyshev/3d-models/releases/download/v0.3.5/magsafe_holder_v0.3.5.zip) for source, STLs, images, and license files.
 3. [Follow the assembly instructions](releases/v0.3/README.md#assembly-instructions).
 
-The downloads above are the published v0.3.4 artifacts. The ZIP includes the
-updated documentation; STL geometry and the Bambu profile are unchanged from
-v0.3.3.
+The v0.3.5 package includes one pink PETG Bambu project, with the upright
+support rotated 90 degrees on the plate.
 
 **Testing status:** a working prototype and core components have been physically
-tested. The exact final lightweight 3MF is slice-verified, but has not yet been
+tested. The exact v0.3.5 PETG 3MF is slice-verified, but has not yet been
 printed and load-tested as a complete set. Do not treat it as a fully print-tested
 profile. See the [validation checklist](releases/v0.3/README.md#final-profile-validation-checklist).
 
 ## Version 0.3
 
-The latest patch is [v0.3.4](https://github.com/domyshev/3d-models/releases/tag/v0.3.4),
-which fixes release-gallery folder links and makes historical links usable from
-the downloaded ZIP. Photos, geometry, and print settings are unchanged from
-v0.3.3.
+The latest patch is [v0.3.5](https://github.com/domyshev/3d-models/releases/tag/v0.3.5),
+which restores the limited-texture support with smooth upper ears and sets
+OpenSCAD to show the assembled holder by default.
 
 Version 0.3 is a single eight-piece design, named simply **MagSafe Holder v0.3**.
 It has no Compact or Full-Height selection. The two long and two short legs
@@ -33,7 +31,7 @@ indexed outer-textured ring, hollow support without a leveling screw, rounded
 integral feet, and textured M12 fasteners. See the release notes for per-object
 infill settings and testing notes. The design and core components have been
 physically tested, including a reprint of the latest textured ring. Not every
-minor surface revision has been reprinted; the optimized infill profile has
+minor surface revision has been reprinted; the current PETG profile has
 been checked by slicing but has not yet been physically load-tested.
 
 ## Printed prototype — v0.3
@@ -70,7 +68,7 @@ Charger photos and caliper-based annotations appear before the
 The set contains eight pieces: one ring, one support, two long legs, two short
 legs, one bolt, and one nut. Long and short legs belong to the same stand.
 
-- [Print settings, local reinforcement, and slicer estimates](releases/v0.3/README.md#bill-of-materials-and-print-strength).
+- [Print settings and slicer estimates](releases/v0.3/README.md#bill-of-materials-and-print-strength).
 - [Step-by-step assembly](releases/v0.3/README.md#assembly-instructions).
 - [Assembled views and OpenSCAD view selector](releases/v0.3/README.md#how-to-see-the-assembled-holder).
 - [Historical v0.1 and v0.2 designs](HISTORY.md), including the retired Full-Height and Compact configurations.
