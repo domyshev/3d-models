@@ -10,8 +10,8 @@ notices.
 - [Modular MagSafe Holder](models/magsafe_holder/README.md) — a tested,
   adjustable desktop holder for the official Apple MagSafe Charger, built as
   a modular OpenSCAD construction system.
-  [Latest release: v0.3.5](models/magsafe_holder/releases/v0.3/README.md) includes
-  one eight-piece design and a pink PETG profile for the Bambu Lab A1 mini.
+  [Latest release: v0.4.0](models/magsafe_holder/releases/v0.4/README.md) includes
+  detachable M10 legs and a print-tested pink PETG design for the A1 mini.
 
 ## Component library
 

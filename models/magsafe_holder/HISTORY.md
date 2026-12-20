@@ -1,9 +1,17 @@
 # MagSafe Holder release history
 
-Historical designs and print profiles, not instructions for v0.3.
+Historical designs and print profiles, not instructions for v0.4.
 For the current model, start with [the main guide](README.md).
 Historical assets are linked to immutable GitHub tags because they are not
 included in the current-model ZIP. Internet access is required to view them.
+
+## Version 0.3 (historical)
+
+The eight-piece design uses four integral rounded-leg bodies and M12 studs.
+See the [v0.3.5 snapshot](https://github.com/domyshev/3d-models/tree/v0.3.5/models/magsafe_holder/releases/v0.3)
+and [published v0.3.4 release](https://github.com/domyshev/3d-models/releases/tag/v0.3.4).
+The v0.4 version replaces these legs with M10 tubes, detachable feet and
+removable studs; the two thread sizes are not interchangeable.
 
 Version **0.2** provides both **Full-Height** and **Compact** configurations.
 The stand has been assembled and tested as a functional desktop MagSafe holder.

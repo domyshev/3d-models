@@ -2,85 +2,57 @@
 
 ## Start here
 
-1. [Download the A1 mini Bambu Studio project](https://github.com/domyshev/3d-models/releases/download/v0.3.5/magsafe_holder_v0.3_a1_mini.3mf).
-2. [Download the complete v0.3.5 ZIP](https://github.com/domyshev/3d-models/releases/download/v0.3.5/magsafe_holder_v0.3.5.zip) for source, STLs, images, and license files.
-3. [Follow the assembly instructions](releases/v0.3/README.md#assembly-instructions).
+1. [Download the pink PETG A1 mini Bambu Studio project](https://github.com/domyshev/3d-models/releases/download/v0.4.0/holder_m10_pink_petg_a1_mini.3mf).
+2. [Download the complete v0.4.0 ZIP](https://github.com/domyshev/3d-models/releases/download/v0.4.0/magsafe_holder_v0.4.0.zip) for source, STLs, images, and license files.
+3. [Read the assembly instructions](releases/v0.4/README.md#assembly-instructions).
 
-The v0.3.5 package includes one pink PETG Bambu project, with the upright
-support rotated 90 degrees on the plate.
+**Print-tested:** the author successfully printed the parts in pink Generic PETG,
+assembled the stand and verified stability and phone retention in everyday use.
+The final consolidated plate is slice-verified. This is not a formal load test.
 
-**Testing status:** a working prototype and core components have been physically
-tested. The exact v0.3.5 PETG 3MF is slice-verified, but has not yet been
-printed and load-tested as a complete set. Do not treat it as a fully print-tested
-profile. See the [validation checklist](releases/v0.3/README.md#final-profile-validation-checklist).
+![Printed holder with MagSafe charger](releases/v0.4/images/photos/04-front.png)
 
-## Version 0.3
+## Version 0.4 — detachable M10 legs
 
-The latest patch is [v0.3.5](https://github.com/domyshev/3d-models/releases/tag/v0.3.5),
-which restores the limited-texture support with smooth upper ears and sets
-OpenSCAD to show the assembled holder by default.
+The current [v0.4.0 release](https://github.com/domyshev/3d-models/releases/tag/v0.4.0)
+contains one 16-piece design with replaceable tubes, detachable round feet,
+and headless M10 studs. The front/rear tubes are 37.5 mm long and the lateral
+tubes are 25.1 mm long. Both ends of every tube use right-hand threads.
 
-Version 0.3 is a single eight-piece design, named simply **MagSafe Holder v0.3**.
-It has no Compact or Full-Height selection. The two long and two short legs
-serve the X and Y axes of the same holder, not separate height variants.
-
-The release files are under
-[releases/v0.3/](releases/v0.3/README.md), with a self-contained OpenSCAD source,
-individual STLs, and one A1 mini Bambu Studio project. It combines the latest
-indexed outer-textured ring, hollow support without a leveling screw, rounded
-integral feet, and textured M12 fasteners. See the release notes for per-object
-infill settings and testing notes. The design and core components have been
-physically tested, including a reprint of the latest textured ring. Not every
-minor surface revision has been reprinted; the current PETG profile has
-been checked by slicing but has not yet been physically load-tested.
-
-## Printed prototype — v0.3
-
-| Front-left | Front-right |
+| Landscape mode | Portrait mode |
 | --- | --- |
-| ![Printed holder, front-left](releases/v0.3/images/photos/stand-front-left.png) | ![Printed holder, front-right](releases/v0.3/images/photos/stand-front-right.png) |
+| ![Landscape](releases/v0.4/images/photos/06-landscape-phone.png) | ![Portrait](releases/v0.4/images/photos/08-portrait-phone.png) |
 
-| Back-right | Back-left |
-| --- | --- |
-| ![Printed holder, back-right](releases/v0.3/images/photos/stand-back-right.png) | ![Printed holder, back-left](releases/v0.3/images/photos/stand-back-left.png) |
+Real photographs with AI-assisted background cleanup.
 
-These are real photographs with AI-assisted background and lighting cleanup.
+**Material:** use PETG at least for the retaining ring. The author observed that
+a PLA ring may crack under strong nut tightening. Tighten the nut firmly by
+hand, using gloves or a cloth for grip. A wrench can overtighten the joint.
+See the [material and tightening recommendations](releases/v0.4/README.md#material-and-tightening-recommendations).
 
-## Apple MagSafe compatibility — check before printing
+## MagSafe compatibility
 
-The ring was physically tested with the original Apple MagSafe Charger shown in
-the [illustrated measurements](releases/v0.3/README.md#magsafe-compatibility--check-before-printing).
-Direct caliper measurements of this unit are:
-
-- **Outside diameter: 56 mm.**
-- **Gray rim thickness: 5.5 mm.**
-- **Maximum overall thickness including the white charging face: 5.7 mm.**
-
-The maximum thickness is not the height of the white protrusion. These dimensions
-apply to the measured unit, not every Apple revision. Measure your charger before
-printing: other revisions and third-party chargers are not confirmed to fit.
-This is compatibility with the charger, not a specific iPhone model.
-Charger photos and caliper-based annotations appear before the
-[pastel assembly views](releases/v0.3/README.md#assembly-views) in the release notes.
+The tested original Apple charger measures **56 mm in diameter**, **5.5 mm
+at the gray rim**, and **5.7 mm at its thickest point**. Compare your charger
+before printing. These measurements do not establish compatibility with every
+Apple revision or third-party charger.
+[Annotated photographs](releases/v0.4/README.md#magsafe-compatibility).
 
 ## Printing and assembly
 
-The set contains eight pieces: one ring, one support, two long legs, two short
-legs, one bolt, and one nut. Long and short legs belong to the same stand.
+- [Print settings, parts and slicer estimates](releases/v0.4/README.md#bill-of-materials-and-print-settings).
+- [Step-by-step assembly](releases/v0.4/README.md#assembly-instructions).
+- [OpenSCAD source](releases/v0.4/src/magsafe_holder.scad), assembled by default.
+- [Historical designs](HISTORY.md), including v0.3 integral legs and the older
+  v0.2 Full-Height and Compact configurations.
 
-- [Print settings and slicer estimates](releases/v0.3/README.md#bill-of-materials-and-print-strength).
-- [Step-by-step assembly](releases/v0.3/README.md#assembly-instructions).
-- [Assembled views and OpenSCAD view selector](releases/v0.3/README.md#how-to-see-the-assembled-holder).
-- [Historical v0.1 and v0.2 designs](HISTORY.md), including the retired Full-Height and Compact configurations.
-
-Use the [self-contained release source](releases/v0.3/src/magsafe_holder.scad)
-for v0.3, not the older development source under `src/`. There is no assembled
-print-in-place STL; print the individual parts or use the supplied 3MF.
+The M10 legs are not compatible with the M12 base of v0.3. Use the self-contained
+release source, not the older development source under `src/`.
 
 ## License and dependencies
 
-This distribution is **GPL-3.0-or-later**. See [LICENSE](LICENSE), the
-[full GPL text](../../LICENSES/GPL-3.0-or-later.txt), and
+GPL-3.0-or-later. See [LICENSE](LICENSE),
+[full GPL text](../../LICENSES/GPL-3.0-or-later.txt) and
 [third-party notices](THIRD_PARTY_NOTICES.md) for the pinned threading library.
-Future licensing ideas are archived separately in [LICENSING_PLANS.md](LICENSING_PLANS.md)
-and do not add restrictions to this release.
+Future licensing ideas in [LICENSING_PLANS.md](LICENSING_PLANS.md) do not add
+restrictions to this release.
