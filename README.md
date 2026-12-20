@@ -13,6 +13,11 @@ notices.
   [Latest release: v0.4.0](models/magsafe_holder/releases/v0.4/README.md) includes
   detachable M10 legs and a print-tested pink PETG design for the A1 mini.
 
+  <p>
+    <a href="models/magsafe_holder/releases/v0.4/images/photos/06-landscape-phone.png"><img src="models/magsafe_holder/releases/v0.4/images/photos/06-landscape-phone.png" height="180" alt="MagSafe holder with an iPhone in landscape mode"></a>
+    <a href="models/magsafe_holder/releases/v0.4/images/photos/04-front.png"><img src="models/magsafe_holder/releases/v0.4/images/photos/04-front.png" height="180" alt="MagSafe holder front view with charger installed"></a>
+  </p>
+
 ## Component library
 
 The [details library](details/README.md) documents independently reusable parts

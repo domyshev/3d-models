@@ -1,5 +1,11 @@
 # Modular MagSafe Holder
 
+**Versions:** [v0.4 — current](releases/v0.4/README.md) ·
+[v0.3 — integral rounded legs](releases/v0.3/README.md) ·
+[v0.2 — Full-Height and Compact](releases/v0.2/README.md) ·
+[v0.1 — original](releases/v0.1/README.md) ·
+[All GitHub releases](https://github.com/domyshev/3d-models/releases).
+
 ## Start here
 
 1. [Download the pink PETG A1 mini Bambu Studio project](https://github.com/domyshev/3d-models/releases/download/v0.4.0/holder_m10_pink_petg_a1_mini.3mf).
