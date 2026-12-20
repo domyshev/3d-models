@@ -1,11 +1,7 @@
 // Stud 6.5+15+6.5 mm; sharp 16-tooth knob, overall diameter 8 mm, height 6 mm.
-// Knob without adhesion ring; overall height remains 6 mm.
+// Use slicer-generated brims for bed adhesion.
 use <lib/threads.scad>
 part = "layout"; // [layout,stud,knob]
-with_pad = false;
-pad_height = 0.2;
-stud_pad_diameter = 14;
-knob_pad_diameter = 12;
 thread_length = 6.5;
 smooth_length = 15;
 thread_diameter = 5.65;
@@ -18,9 +14,8 @@ knob_root_diameter = 7.2;
 teeth = 16;
 $fn = 64;
 epsilon = 0.02;
-part_z = with_pad ? pad_height : 0;
 
-module stud_body() {
+module stud() {
     union() {
         metric_thread(diameter = thread_diameter, pitch = thread_pitch,
                       length = thread_length, internal = false, leadin = 3);
@@ -29,13 +24,6 @@ module stud_body() {
         translate([0, 0, thread_length + smooth_length])
             metric_thread(diameter = thread_diameter, pitch = thread_pitch,
                           length = thread_length, internal = false, leadin = 1);
-    }
-}
-
-module stud() {
-    union() {
-        if (with_pad) cylinder(d = stud_pad_diameter, h = pad_height);
-        translate([0, 0, part_z]) stud_body();
     }
 }
 

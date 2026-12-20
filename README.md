@@ -7,9 +7,6 @@ notices.
 
 ## Models
 
-- [Modular shower shelf](models/modular_shower_grid/README.md) — a printable
-  basket that clamps to a round rail, with a complete OpenSCAD assembly.
-
 - [Modular MagSafe Holder](models/magsafe_holder/README.md) — a tested,
   adjustable desktop holder for the official Apple MagSafe Charger, built as
   a modular OpenSCAD construction system.
@@ -19,6 +16,14 @@ notices.
   <p>
     <a href="models/magsafe_holder/releases/v0.4/images/photos/06-landscape-phone.png"><img src="models/magsafe_holder/releases/v0.4/images/photos/06-landscape-phone.png" height="180" alt="MagSafe holder with an iPhone in landscape mode"></a>
     <a href="models/magsafe_holder/releases/v0.4/images/photos/04-front.png"><img src="models/magsafe_holder/releases/v0.4/images/photos/04-front.png" height="180" alt="MagSafe holder front view with charger installed"></a>
+  </p>
+
+- [Modular shower shelf](models/modular_shower_grid/README.md) — a printable
+  basket that clamps to a round rail, with a complete OpenSCAD assembly.
+
+  <p>
+    <a href="models/modular_shower_grid/photos/installed.jpg"><img src="models/modular_shower_grid/photos/installed.jpg" height="180" alt="Empty shower shelf mounted above a round rail"></a>
+    <a href="models/modular_shower_grid/photos/in-use.jpg"><img src="models/modular_shower_grid/photos/in-use.jpg" height="180" alt="Shower shelf with bottles and a sponge"></a>
   </p>
 
 ## Component library
