@@ -7,6 +7,9 @@ notices.
 
 ## Models
 
+- [Modular shower shelf](models/modular_shower_grid/README.md) — a printable
+  basket that clamps to a round rail, with a complete OpenSCAD assembly.
+
 - [Modular MagSafe Holder](models/magsafe_holder/README.md) — a tested,
   adjustable desktop holder for the official Apple MagSafe Charger, built as
   a modular OpenSCAD construction system.
