@@ -146,6 +146,9 @@ Historical releases remain available via [the release history](../../HISTORY.md)
 
 ## License
 
-GPL-3.0-or-later. See [LICENSE](../../LICENSE),
+OpenSCAD source and existing GPL grants remain GPL-3.0-or-later.
+The original author's rights in the v0.4.0 printable geometry are additionally
+licensed under CC BY 4.0; see [PRINTABLE-LICENSE.md](PRINTABLE-LICENSE.md).
+See [LICENSE](../../LICENSE),
 [third-party notices](../../THIRD_PARTY_NOTICES.md) and
 [full GPL text](../../../../LICENSES/GPL-3.0-or-later.txt).

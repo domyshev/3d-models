@@ -57,7 +57,10 @@ release source, not the older development source under `src/`.
 
 ## License and dependencies
 
-GPL-3.0-or-later. See [LICENSE](LICENSE),
+OpenSCAD source and existing GPL grants remain GPL-3.0-or-later. The v0.4.0
+printable model geometry is additionally available under CC BY 4.0 for the
+original author's rights; see the [printable model license](releases/v0.4/PRINTABLE-LICENSE.md).
+See [LICENSE](LICENSE),
 [full GPL text](../../LICENSES/GPL-3.0-or-later.txt) and
 [third-party notices](THIRD_PARTY_NOTICES.md) for the pinned threading library.
 Future licensing ideas in [LICENSING_PLANS.md](LICENSING_PLANS.md) do not add
